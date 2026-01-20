@@ -17,6 +17,7 @@ import {
   Code2,
   BarChart3,
 } from "lucide-react";
+import ThreeDLogo from "./components/ThreeDLogo";
 
 const stats = [
   {
@@ -606,27 +607,8 @@ export default function Home() {
               </motion.div>
             </div>
 
-            <div className="hero-phones phone-mockup-container relative z-[1]">
-              <div className="phone-mockup phone-back">
-                <Image
-                  src="/phoneui1.png"
-                  alt="PortMi Interface"
-                  width={400}
-                  height={810}
-                  className="phone-image grayscale"
-                  priority
-                />
-              </div>
-              <div className="phone-mockup phone-front">
-                <Image
-                  src="/phoneui.png"
-                  alt="PortMi Interface"
-                  width={400}
-                  height={810}
-                  className="phone-image grayscale"
-                  priority
-                />
-              </div>
+            <div className="relative z-[1] flex items-center justify-center">
+              <ThreeDLogo />
             </div>
           </section>
 
